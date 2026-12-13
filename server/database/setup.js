@@ -7,8 +7,8 @@ import mysql from 'mysql2/promise';
 // Root user diye connect kore, karon database ar user banate root lage.
 const host = process.env.DB_HOST || 'localhost';
 const port = Number(process.env.DB_PORT) || 3306;
-const user = process.env.DB_ROOT_USER || 'root';
-const password = process.env.DB_ROOT_PASSWORD || '';
+const user = process.env.DB_USER || 'root';
+const password = process.env.DB_PASSWORD || '';
 
 async function setup() {
   const sql = await readFile(new URL('./schema.sql', import.meta.url), 'utf8');

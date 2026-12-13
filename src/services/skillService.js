@@ -1,11 +1,11 @@
-import { skills, categories } from '../data/skills';
+import api from './api';
 
-// Part 3-e ei duita function backend theke data anbe.
-// Baki app-er code change korte hobe na.
 export async function getAllSkills() {
-  return skills;
+  const { data } = await api.get('/skills');
+  return data.skills;
 }
 
 export async function getCategories() {
-  return categories;
+  const { data } = await api.get('/skills/categories');
+  return data.categories;
 }

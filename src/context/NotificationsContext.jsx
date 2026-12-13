@@ -19,7 +19,7 @@ export function NotificationsProvider({ children }) {
   useEffect(() => {
     refresh();
     if (!userId) return;
-    const id = setInterval(refresh, 4000);
+    const id = setInterval(refresh, 15000);
     return () => clearInterval(id);
   }, [userId, refresh]);
 
