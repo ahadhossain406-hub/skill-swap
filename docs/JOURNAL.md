@@ -11,7 +11,7 @@ This journal records what each team member did on each day. The same entries are
 | Part 1: Frontend prototype | 17 to 22 Nov | Complete React interface with mock data |
 | Part 2: Backend and database | 22 to 24 Nov | REST API and MySQL database |
 | Documentation | 24 Nov | SRS, system design, README, journal |
-| Part 3: Integration and deployment | From 25 Nov | In progress |
+| Part 3: Integration and deployment | From 25 Nov | Done |
 
 ---
 
