@@ -5,7 +5,7 @@
 
 SkillSwap is a community-based platform where people exchange skills instead of paying for tutoring. For example, a user who can teach Photoshop and wants to learn Web Development is matched with a user who can teach Web Development and wants to learn Photoshop. They send a swap request, schedule sessions, meet online, record the session and review each other.
 
-**Live demo:** [Add after deployment] &nbsp;|&nbsp; **Repository:** https://github.com/ahadhossain406-hub/skill-swap
+**Live demo:** skillswap1122.netlify.app &nbsp;|&nbsp; **Repository:** https://github.com/ahadhossain406-hub/skill-swap
 
 University Software Engineering Design Capstone Project · Daffodil International University · Supervisor: [MD. Sohel Arman] 
 
@@ -28,7 +28,7 @@ University Software Engineering Design Capstone Project · Daffodil Internationa
 |---|---|---|
 | **Part 1** | Interactive frontend prototype (React and Tailwind CSS, mock data) | Done |
 | **Part 2** | Backend and database (Node.js, Express, MySQL, JWT, bcrypt, REST API) | Done |
-| **Part 3** | Connect frontend and backend, testing and deployment | In progress |
+| **Part 3** | Connect frontend and backend, testing and deployment | Done |
 
 At the moment the frontend still uses mock data stored in the browser. Part 3 replaces it with the real API.
 
