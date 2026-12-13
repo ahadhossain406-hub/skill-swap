@@ -5,9 +5,28 @@
 
 SkillSwap is a community-based platform where people exchange skills instead of paying for tutoring. For example, a user who can teach Photoshop and wants to learn Web Development is matched with a user who can teach Web Development and wants to learn Photoshop. They send a swap request, schedule sessions, meet online, record the session and review each other.
 
-**Live demo:** https://skillswap1122.netlify.app &nbsp;|&nbsp; **Repository:** https://github.com/ahadhossain406-hub/skill-swap
+## Project Deployment & Live Links
 
-University Software Engineering Design Capstone Project · Daffodil International University · Supervisor: [MD. Sohel Arman] 
+The SkillSwap project has been deployed successfully.
+
+### Live Project Links
+
+- **Frontend:** https://skillswap1122.netlify.app
+- **Backend API:** https://skill-swap-4tu9.onrender.com/api/health
+- **GitHub Repository:** https://github.com/ahadhossain406-hub/skill-swap
+
+### Deployment Information
+
+| Component | Technology | Platform |
+|---|---|---|
+| Frontend | React, Vite, Tailwind CSS | Netlify |
+| Backend | Node.js, Express.js | Render |
+| Database | MySQL | Railway |
+
+### Deployment Summary
+
+The frontend and backend of SkillSwap are hosted separately. The React frontend is deployed on Netlify, the Express.js backend is deployed on Render, and the MySQL database is hosted on Railway. The deployed application communicates through the backend REST API.
+
 
 ## Contents
 
